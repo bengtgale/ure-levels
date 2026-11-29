@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:57:35+00:00",
+ "updated": "2026-11-29T07:08:23+00:00",
  "stations": [
   {
    "ref": "L2208",
@@ -17,11 +17,11 @@
    "url": "https://check-for-flooding.service.gov.uk/station/8011",
    "order": 0,
    "first": "2026-10-04T00:00:00Z",
-   "last": "2026-11-29T05:15:00Z",
-   "latest_value": "0.917",
-   "count": 5393,
-   "change_1h": -0.051,
-   "change_6h": -0.28
+   "last": "2026-11-29T06:30:00Z",
+   "latest_value": "0.856",
+   "count": 5398,
+   "change_1h": -0.045,
+   "change_6h": -0.332
   },
   {
    "ref": "F2206",
@@ -39,11 +39,11 @@
    "url": "https://check-for-flooding.service.gov.uk/station/8113",
    "order": 1,
    "first": "2026-10-04T00:00:00Z",
-   "last": "2026-11-29T05:15:00Z",
-   "latest_value": "1.508",
-   "count": 5393,
-   "change_1h": -0.044,
-   "change_6h": 0.352
+   "last": "2026-11-29T06:30:00Z",
+   "latest_value": "1.450",
+   "count": 5398,
+   "change_1h": -0.049,
+   "change_6h": -0.095
   },
   {
    "ref": "L2205",
@@ -61,11 +61,11 @@
    "url": "https://check-for-flooding.service.gov.uk/station/8133",
    "order": 2,
    "first": "2026-10-04T00:00:00Z",
-   "last": "2026-11-29T05:15:00Z",
-   "latest_value": "1.132",
-   "count": 5391,
+   "last": "2026-11-29T06:30:00Z",
+   "latest_value": "1.095",
+   "count": 5396,
    "change_1h": -0.031,
-   "change_6h": 0.473
+   "change_6h": 0.287
   },
   {
    "ref": "L2203",
@@ -83,11 +83,11 @@
    "url": "https://check-for-flooding.service.gov.uk/station/8176",
    "order": 3,
    "first": "2026-10-04T00:00:00Z",
-   "last": "2026-11-29T05:15:00Z",
-   "latest_value": "0.750",
-   "count": 5392,
-   "change_1h": 0.146,
-   "change_6h": 0.543
+   "last": "2026-11-29T06:30:00Z",
+   "latest_value": "0.808",
+   "count": 5397,
+   "change_1h": 0.023,
+   "change_6h": 0.526
   },
   {
    "ref": "F2202",
@@ -105,11 +105,11 @@
    "url": "https://check-for-flooding.service.gov.uk/station/8215",
    "order": 4,
    "first": "2026-10-04T00:00:00Z",
-   "last": "2026-11-29T05:15:00Z",
-   "latest_value": "0.702",
-   "count": 5378,
-   "change_1h": 0.152,
-   "change_6h": 0.41
+   "last": "2026-11-29T06:30:00Z",
+   "latest_value": "0.871",
+   "count": 5383,
+   "change_1h": 0.126,
+   "change_6h": 0.545
   },
   {
    "ref": "L2201",
@@ -127,11 +127,11 @@
    "url": "https://check-for-flooding.service.gov.uk/station/8028",
    "order": 5,
    "first": "2026-10-04T00:00:00Z",
-   "last": "2026-11-29T05:30:00Z",
-   "latest_value": "10.113",
-   "count": 5392,
-   "change_1h": 0.167,
-   "change_6h": 0.237
+   "last": "2026-11-29T06:45:00Z",
+   "latest_value": "10.478",
+   "count": 5397,
+   "change_1h": 0.297,
+   "change_6h": 0.589
   },
   {
    "ref": "L2200",
@@ -149,11 +149,11 @@
    "url": "https://check-for-flooding.service.gov.uk/station/8004",
    "order": 6,
    "first": "2026-10-04T00:00:00Z",
-   "last": "2026-11-29T05:15:00Z",
-   "latest_value": "0.589",
-   "count": 5393,
-   "change_1h": 0.043,
-   "change_6h": 0.173
+   "last": "2026-11-29T06:30:00Z",
+   "latest_value": "0.669",
+   "count": 5398,
+   "change_1h": 0.067,
+   "change_6h": 0.23
   },
   {
    "ref": "L2402",
@@ -172,11 +172,11 @@
    "order": 7,
    "tide_link": "https://www.tidetime.org/europe/united-kingdom/naburn.htm",
    "first": "2026-10-04T00:00:00Z",
-   "last": "2026-11-29T05:15:00Z",
-   "latest_value": "0.821",
-   "count": 5389,
-   "change_1h": 0.014,
-   "change_6h": 0.056
+   "last": "2026-11-29T06:30:00Z",
+   "latest_value": "0.842",
+   "count": 5394,
+   "change_1h": 0.016,
+   "change_6h": 0.068
   }
  ]
 }
